@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hasil Input</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h2>Haiii !!!</h2>
+
+    <div class="result-card">
+        <p><strong>Nama:</strong> {{ name }}</p>
+        <p><strong>Pesan:</strong> {{ message }}</p>
+    </div>
+
+    <a href="/" class="btn-back">Isi Lagi</a>
+</div>
+</body>
+</html>

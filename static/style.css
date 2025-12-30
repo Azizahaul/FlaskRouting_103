@@ -1,0 +1,116 @@
+/* Reset dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body & Layout */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #307a9c, #3c641c);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: #fff;
+}
+
+/* Kontainer Card */
+.container {
+    width: 100%;
+    max-width: 500px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    padding: 30px 24px;
+}
+
+/* Judul */
+h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 18px;
+    font-weight: bold;
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Label */
+label {
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+/* Input & Textarea */
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: none;
+    font-size: 15px;
+    outline: none;
+    transition: 0.2s ease-in-out;
+}
+
+/* Fokus Input */
+input[type="text"]:focus,
+textarea:focus {
+    box-shadow: 0 0 0 3px rgba(255,255,255,0.5);
+}
+
+/* Tombol Kirim */
+button {
+    background: #bda529;
+    color: #1b1907;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s ease-in-out;
+}
+
+/* Hover Tombol */
+button:hover {
+    background: #ffd700;
+}
+
+/* Halaman Result */
+.result-card {
+    background: rgba(255, 255, 255, 0.12);
+    padding: 24px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.result-card p {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.btn-back {
+    display: inline-block;
+    margin-top: 14px;
+    background: #fff;
+    color: #3c2858;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s ease-in-out;
+}
+
+.btn-back:hover {
+    background: #f1f1f1;
+    color: #3a274a;
+}
